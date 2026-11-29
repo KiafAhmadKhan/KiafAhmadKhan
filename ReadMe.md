@@ -5,7 +5,7 @@
 
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/KiafAhmadKhan/KiafAhmadKhan/main/profile-3d-contrib/profile-gitblock.svg" alt="3D Contribution Graph" />
+  <img src="game.gif" alt="GitHub Space Shooter" />
 </div>
 # 💫 About Me:
 hii I am Kaif ahmad khan - data science engineer specilist in artificial intelligence and machine learning,<br>"Hello, I am an MCA post graduate with prior experience in technical support at Agis Startek , Also in Uber Technical support team and a strong focus on Data Science and Machine Learning. My core technical stack includes Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn, and PyTorch . Recently, I built an AI-powered personal finance management system featuring custom data cataloging and data lineage to track and manage data workflows And Few more Machine Learning Predictive Models. My support experience gave me strong troubleshooting and communication skills, and now I’m looking to apply my coding and analytical abilities to build scalable, data-driven solutions."
