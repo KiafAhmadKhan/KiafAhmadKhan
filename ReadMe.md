@@ -1,36 +1,3 @@
-name: generate animation
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-
-    steps:
-      - name: generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: push github-contribution-grid-snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 # 💫 About Me:
 hii I am Kaif ahmad khan - data science engineer specilist in artificial intelligence and machine learning,<br>"Hello, I am an MCA post graduate with prior experience in technical support at Agis Startek , Also in Uber Technical support team and a strong focus on Data Science and Machine Learning. My core technical stack includes Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn, and PyTorch . Recently, I built an AI-powered personal finance management system featuring custom data cataloging and data lineage to track and manage data workflows And Few more Machine Learning Predictive Models. My support experience gave me strong troubleshooting and communication skills, and now I’m looking to apply my coding and analytical abilities to build scalable, data-driven solutions."
 
