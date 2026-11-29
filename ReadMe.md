@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=10B981&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3E%3E%3E+import+kaif_ahmad_khan+as+ds;%3E%3E%3E+ds.skills+%3D+%5B'Python'%2C+'PyTorch'%2C+'SQL'%5D;%3E%3E%3E+ds.status+%3D+'Building+AI%2FML+Models';%3E%3E%3E+print('Ready+to+collaborate!')" alt="Python Terminal" />
+</p>
+<p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F43F5E&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kaif+Ahmad+Khan+%F0%9F%91%8B;Data+Science+%26+AI%2FML+Engineer;Python+%7C+PyTorch+%7C+Scikit-Learn+%7C+SQL;Building+Scalable+Data-Driven+Solutions" alt="Typing SVG" />
   </a>
