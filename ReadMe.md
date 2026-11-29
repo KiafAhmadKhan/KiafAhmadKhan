@@ -31,7 +31,6 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-## last animation
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Kaif%20Ahmad%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20%26%20ML%20Engineer&descAlignY=60&descSize=18" width="100%" />
 </p>
