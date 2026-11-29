@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=6D28D9&height=200&section=header&text=Kaif%20Ahmad%20Khan&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20and%20ML%20Engineer&descAlignY=65&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=A855F7&background=0D1117&center=true&vCenter=true&width=800&height=100&lines=KAIF+AHMAD+KHAN;AI+%26+ML+ENGINEER+%7C+DATA+SCIENCE" alt="Banner" />
 </p>
 
 # 💫 About Me:
