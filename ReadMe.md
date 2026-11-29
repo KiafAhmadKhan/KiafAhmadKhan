@@ -35,3 +35,6 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=KiafAhmadKhan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:8B5CF6&height=120&section=footer&animation=twinkling" width="100%" />
+</p>
