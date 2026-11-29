@@ -22,6 +22,7 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
   <img src="https://github-readme-stats.vercel.app/api?username=KiafAhmadKhan&show_icons=true&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
 </div>
 
+<div align="center">
   <h3>✍️ Random Dev Quote</h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
 </div>
