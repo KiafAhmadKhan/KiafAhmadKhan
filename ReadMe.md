@@ -24,7 +24,10 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kiafahmadkhan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+<div align="center">
+  <h3>✍️ Random Dev Quote</h3>
+  <img src="YAHAN_APNA_QUOTE_WALA_LINK_PASTE_KARO" alt="Random Dev Quote" />
+</div>
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=kiafahmadkhan&limit=5&theme=dark&combine_all_yearly_contributions=true)
