@@ -12,8 +12,7 @@
 # 💫 About Me:
 hii I am Kaif ahmad khan - data science engineer specilist in artificial intelligence and machine learning,<br>"Hello, I am an MCA post graduate with prior experience in technical support at Agis Startek , Also in Uber Technical support team and a strong focus on Data Science and Machine Learning. My core technical stack includes Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn, and PyTorch . Recently, I built an AI-powered personal finance management system featuring custom data cataloging and data lineage to track and manage data workflows And Few more Machine Learning Predictive Models. My support experience gave me strong troubleshooting and communication skills, and now I’m looking to apply my coding and analytical abilities to build scalable, data-driven solutions."
 
-
-                                                        ## 🌐 Socials:
+  ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/kaifahmad.khan) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/kaifahmadkhan__01?bqrl=MXhhcHRidTkzZ2pnOQ==) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaifahmadkhan033@gmail.com) 
 
 # 💻 Tech Stack:
