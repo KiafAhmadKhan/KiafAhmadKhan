@@ -1,9 +1,9 @@
-## INTRO
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=10B981&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3E%3E%3E+import+kaif_ahmad_khan+as+ds;%3E%3E%3E+ds.skills+%3D+%5B'Python'%2C+'PyTorch'%2C+'SQL'%5D;%3E%3E%3E+ds.status+%3D+'Building+AI%2FML+Models';%3E%3E%3E+print('Ready+to+collaborate!')" alt="Python Terminal" />
 </p>
 
-## pacman game
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KiafAhmadKhan/KiafAhmadKhan/output/pacman-contribution-graph-dark.svg" />
@@ -24,7 +24,7 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 ![](https://streak-stats.demolab.com/?user=kiafahmadkhan&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kiafahmadkhan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## Thoughts
+
 <div align="center">
   <h3>✍️ Random Dev Quote</h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
