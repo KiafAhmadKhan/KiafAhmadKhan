@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kaif+Ahmad+Khan+%F0%9F%91%8B;Data+Science+%26+AI%2FML+Engineer;Python+%7C+PyTorch+%7C+Scikit-Learn+%7C+SQL;Building+Scalable+Data-Driven+Solutions" alt="Typing SVG" />
+  </a>
+</p>
+## snake animation
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KiafAhmadKhan/KiafAhmadKhanE/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KiafAhmadKhan/KiafAhmadKhan/output/github-contribution-grid-snake.svg" />
