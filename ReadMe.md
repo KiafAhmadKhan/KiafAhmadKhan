@@ -5,8 +5,9 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:6D28D9,100:00F5D4&height=200&section=header&text=Kaif%20Ahmad%20Khan&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20%26%20ML%20Engineer%20|%20Data%20Science&descAlignY=65&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:6D28D9,100:00F5D4&height=200&section=header&text=Kaif%20Ahmad%20Khan&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20%26%20ML%20Engineer%20%7C%20Data%20Science&descAlignY=65&descSize=18" width="100%" />
 </p>
+
 # 💫 About Me:
 hii I am Kaif ahmad khan - data science engineer specilist in artificial intelligence and machine learning,<br>"Hello, I am an MCA post graduate with prior experience in technical support at Agis Startek , Also in Uber Technical support team and a strong focus on Data Science and Machine Learning. My core technical stack includes Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn, and PyTorch . Recently, I built an AI-powered personal finance management system featuring custom data cataloging and data lineage to track and manage data workflows And Few more Machine Learning Predictive Models. My support experience gave me strong troubleshooting and communication skills, and now I’m looking to apply my coding and analytical abilities to build scalable, data-driven solutions."
 
