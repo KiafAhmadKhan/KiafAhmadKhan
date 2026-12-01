@@ -36,11 +36,11 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
   <img src="https://streak-stats.demolab.com?user=KiafAhmadKhan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F43F5E&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kaif+Ahmad+Khan+%F0%9F%91%8B;Data+Science+%26+AI%2FML+Engineer;Python+%7C+PyTorch+%7C+Scikit-Learn+%7C+SQL;Building+Scalable+Data-Driven+Solutions" alt="Typing SVG" />
-  </a>
-</p>
+<div align="center">
+  <h2>📊 GitHub Stats:</h2>
+  <img src="https://streak-stats.demolab.com?user=KiafAhmadKhan&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
+</div>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:8B5CF6&height=120&section=footer&animation=twinkling" width="100%" />
