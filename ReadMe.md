@@ -105,7 +105,7 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
         <img src="https://img.shields.io/badge/Analytics-3776AB?style=for-the-badge" />
         <br/><br/>
         <p>Exploratory data analysis uncovering customer shopping habits and purchasing trends.</p>
-        <a href="https://github.com/KiafAhmadKhan/costomer-purchasing-behavior">
+        <a href="https://github.com/KiafAhmadKhan/-Customer-Purchasing-Behavior-Predictor-KNN-Classifier-">
           <img src="https://img.shields.io/badge/View_Project-00F5D4?style=for-the-badge&logo=github&logoColor=black" />
         </a>
       </td>
