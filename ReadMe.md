@@ -19,7 +19,7 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 
 <div align="center">
   <h2>🏆 GitHub Trophies</h2>
-  <img src="https://github-profile-trophy.vercel.app/?username=KiafAhmadKhan&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=KiafAhmadKhan&theme=onedark&no-frame=true&column=7" alt="GitHub Trophies" />
 </div>
 
 <div align="center">
