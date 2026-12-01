@@ -45,7 +45,7 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FF2E2E&background=0D1117&center=true&vCenter=true&width=750&height=80&lines=Hi%2C+I'm+Kaif+Ahmad+Khan;AI+%26+ML+Engineer+%7C+Data+Science;Python+%7C+Machine+Learning+%7C+Deep+Learning" alt="Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FF2E2E&center=true&vCenter=true&width=750&height=80&lines=Hi%2C+I'm+Kaif+Ahmad+Khan;AI+%26+ML+Engineer+%7C+Data+Science;Python+%7C+Machine+Learning+%7C+Deep+Learning" alt="Typing Intro" />
 </div>
 
 <p align="center">
