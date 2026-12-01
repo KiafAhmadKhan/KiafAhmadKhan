@@ -19,7 +19,7 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 
 <div align="center">
   <h2>📊 GitHub Stats:</h2>
-  <img src="https://github-readme-stats.vercel.app/api?username=KiafAhmadKhan&show_icons=true&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=KiafAhmadKhan&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
 </div>
 
 <div align="center">
