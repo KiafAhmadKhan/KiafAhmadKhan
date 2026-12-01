@@ -136,9 +136,9 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
-<<div align="center">
+<div align="center">
   <h2>📊 GitHub Stats:</h2>
-  <img src="https://streak-stats.demolab.com?user=KiafAhmadKhan&theme=dark&hide_border=true&border_radius=5" alt="Kaif Ahmad Khan's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KiafAhmadKhan&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
 </div>
 
 <div align="center">
