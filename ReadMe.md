@@ -15,9 +15,6 @@
 </div>
 
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FACC15&center=true&vCenter=true&width=650&lines=Gotham's+Data+Scientist+%26+AI%2FML+Engineer;Python+%7C+MySQL+%7C+Deep+Learning+%7C+PyTorch;Turning+Raw+Data+Into+Intelligent+Systems" alt="Batman Typing SVG" />
-</div>
 # 💫 About Me:
 hii I am Kaif ahmad khan - data science engineer specilist in artificial intelligence and machine learning,<br>"Hello, I am an MCA post graduate with prior experience in technical support at Agis Startek , Also in Uber Technical support team and a strong focus on Data Science and Machine Learning. My core technical stack includes Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn, and PyTorch . Recently, I built an AI-powered personal finance management system featuring custom data cataloging and data lineage to track and manage data workflows And Few more Machine Learning Predictive Models. My support experience gave me strong troubleshooting and communication skills, and now I’m looking to apply my coding and analytical abilities to build scalable, data-driven solutions."
 
