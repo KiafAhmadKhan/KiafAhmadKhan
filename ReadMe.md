@@ -14,9 +14,6 @@
   <img src="https://img.shields.io/badge/MySQL_%26_Analytics-16A34A?style=for-the-badge&logo=mysql&logoColor=FFFFFF" />
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Data+Scientist+%26+AI%2FML+Engineer;Python+%7C+MySQL+%7C+Deep+Learning+%7C+PyTorch;Turning+Raw+Data+Into+Intelligent+Systems" alt="Typing SVG" />
-</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FACC15&center=true&vCenter=true&width=650&lines=Gotham's+Data+Scientist+%26+AI%2FML+Engineer;Python+%7C+MySQL+%7C+Deep+Learning+%7C+PyTorch;Turning+Raw+Data+Into+Intelligent+Systems" alt="Batman Typing SVG" />
