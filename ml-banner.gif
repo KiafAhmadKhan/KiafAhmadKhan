@@ -1,61 +1,135 @@
-<div align="center">
-  <img src="./ml-banner.gif" width="750" alt="Machine Learning Banner" />
-</div>
+import base64
 
-<br/>
+svg_content = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#13092b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
-## 💫 About Me
+  <style>
+    @keyframes pulseNode {
+      0%, 100% { r: 6; opacity: 1; }
+      50% { r: 8.5; opacity: 0.7; }
+    }
+    @keyframes flowSignal {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes curveDraw {
+      0%, 100% { stroke-dashoffset: 0; }
+      50% { stroke-dashoffset: 25; }
+    }
+    .n1 { animation: pulseNode 2.2s ease-in-out infinite; }
+    .n2 { animation: pulseNode 2.2s ease-in-out infinite 0.5s; }
+    .n3 { animation: pulseNode 2.2s ease-in-out infinite 1.0s; }
+    .synapse { stroke-dasharray: 6 6; animation: flowSignal 1.2s linear infinite; }
+    .curve { stroke-dasharray: 220; animation: curveDraw 4s ease-in-out infinite; }
+  </style>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Focus-AI%2FML_%26_Data_Science-00F5D4?style=for-the-badge&logo=python&logoColor=black" />
-  <img src="https://img.shields.io/badge/Degree-MCA_Postgraduate-6D28D9?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Work-10B981?style=for-the-badge&logo=target&logoColor=white" />
-</p>
+  <!-- Background -->
+  <rect width="900" height="240" fill="url(#bgGrad)"/>
 
-Hi, I'm **Kaif Ahmad Khan** — an aspiring **Data Science & AI/ML Engineer** passionate about turning raw data into intelligent, scalable solutions.
+  <!-- Subtle Tech Grid -->
+  <g stroke="#1e293b" stroke-width="0.6" opacity="0.45">
+    <line x1="0" y1="48" x2="900" y2="48"/>
+    <line x1="0" y1="96" x2="900" y2="96"/>
+    <line x1="0" y1="144" x2="900" y2="144"/>
+    <line x1="0" y1="192" x2="900" y2="192"/>
+    <line x1="150" y1="0" x2="150" y2="240"/>
+    <line x1="300" y1="0" x2="300" y2="240"/>
+    <line x1="450" y1="0" x2="450" y2="240"/>
+    <line x1="600" y1="0" x2="600" y2="240"/>
+    <line x1="750" y1="0" x2="750" y2="240"/>
+  </g>
 
-- 🎓 **Education:** MCA Postgraduate with a strong foundation in Machine Learning, Deep Learning, and Data Analytics.
-- 💼 **Past Experience:** Worked in Technical Support at **Agis Startek** and the **Uber Technical Support Team**, building strong troubleshooting, analytical, and communication skills.
-- 🛠️ **Core Stack:** `Python` • `SQL` • `MySQL` • `NumPy` • `Pandas` • `Matplotlib` • `Seaborn` • `Scikit-Learn` • `PyTorch`
-- 🚀 **Key Builds:** Developed an **AI-Powered Personal Finance Management System** (with custom data cataloging & data lineage), a **Gemini-powered Jarvis Assistant**, and multiple end-to-end ML predictive models.
-- 🎯 **Career Goal:** Seeking entry-level **Data Science / AI / ML** roles to build impactful, data-driven products.
+  <!-- Neural Network Connections (Left Side) -->
+  <g stroke="#334155" stroke-width="1.2">
+    <!-- Input (70) to Hidden 1 (175) -->
+    <line x1="70" y1="60" x2="175" y2="45"/><line x1="70" y1="60" x2="175" y2="95"/>
+    <line x1="70" y1="60" x2="175" y2="145"/><line x1="70" y1="60" x2="175" y2="195"/>
+    <line x1="70" y1="120" x2="175" y2="45"/><line x1="70" y1="120" x2="175" y2="95"/>
+    <line x1="70" y1="120" x2="175" y2="145"/><line x1="70" y1="120" x2="175" y2="195"/>
+    <line x1="70" y1="180" x2="175" y2="45"/><line x1="70" y1="180" x2="175" y2="95"/>
+    <line x1="70" y1="180" x2="175" y2="145"/><line x1="70" y1="180" x2="175" y2="195"/>
 
----
+    <!-- Hidden 1 (175) to Hidden 2 (280) -->
+    <line x1="175" y1="45" x2="280" y2="70"/><line x1="175" y1="45" x2="280" y2="120"/><line x1="175" y1="45" x2="280" y2="170"/>
+    <line x1="175" y1="95" x2="280" y2="70"/><line x1="175" y1="95" x2="280" y2="120"/><line x1="175" y1="95" x2="280" y2="170"/>
+    <line x1="175" y1="145" x2="280" y2="70"/><line x1="175" y1="145" x2="280" y2="120"/><line x1="175" y1="145" x2="280" y2="170"/>
+    <line x1="175" y1="195" x2="280" y2="70"/><line x1="175" y1="195" x2="280" y2="120"/><line x1="175" y1="195" x2="280" y2="170"/>
 
-## 🌐 Socials
+    <!-- Hidden 2 (280) to Output (375) -->
+    <line x1="280" y1="70" x2="375" y2="95"/><line x1="280" y1="70" x2="375" y2="145"/>
+    <line x1="280" y1="120" x2="375" y2="95"/><line x1="280" y1="120" x2="375" y2="145"/>
+    <line x1="280" y1="170" x2="375" y2="95"/><line x1="280" y1="170" x2="375" y2="145"/>
+  </g>
 
-<p align="left">
-  <a href="mailto:kaifahmadkhan033@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/KiafAhmadKhan">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-</p>
+  <!-- Active Animated Synapses -->
+  <g class="synapse" stroke="#00f5d4" stroke-width="1.8" opacity="0.85">
+    <line x1="70" y1="60" x2="175" y2="95"/>
+    <line x1="70" y1="120" x2="175" y2="145"/>
+    <line x1="70" y1="180" x2="175" y2="95"/>
+    <line x1="175" y1="95" x2="280" y2="120"/>
+    <line x1="175" y1="145" x2="280" y2="70"/>
+    <line x1="280" y1="120" x2="375" y2="95"/>
+    <line x1="280" y1="70" x2="375" y2="145"/>
+  </g>
 
----
+  <!-- Neural Network Nodes -->
+  <!-- Input Layer -->
+  <circle cx="70" cy="60" r="16" fill="url(#nodeGlow)"/>
+  <circle class="n1" cx="70" cy="60" r="6" fill="#00f5d4"/>
+  <circle cx="70" cy="120" r="16" fill="url(#nodeGlow)"/>
+  <circle class="n2" cx="70" cy="120" r="6" fill="#00f5d4"/>
+  <circle cx="70" cy="180" r="16" fill="url(#nodeGlow)"/>
+  <circle class="n3" cx="70" cy="180" r="6" fill="#00f5d4"/>
 
-## 🛠️ Tech Stack
+  <!-- Hidden Layer 1 -->
+  <circle class="n2" cx="175" cy="45" r="6" fill="#3b82f6"/>
+  <circle class="n1" cx="175" cy="95" r="6" fill="#3b82f6"/>
+  <circle class="n3" cx="175" cy="145" r="6" fill="#3b82f6"/>
+  <circle class="n2" cx="175" cy="195" r="6" fill="#3b82f6"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+  <!-- Hidden Layer 2 -->
+  <circle class="n3" cx="280" cy="70" r="6" fill="#a855f7"/>
+  <circle class="n1" cx="280" cy="120" r="6" fill="#a855f7"/>
+  <circle class="n2" cx="280" cy="170" r="6" fill="#a855f7"/>
 
----
+  <!-- Output Layer -->
+  <circle cx="375" cy="95" r="18" fill="url(#nodeGlow)"/>
+  <circle class="n1" cx="375" cy="95" r="7" fill="#00f5d4"/>
+  <circle cx="375" cy="145" r="18" fill="url(#nodeGlow)"/>
+  <circle class="n3" cx="375" cy="145" r="7" fill="#00f5d4"/>
 
-<div align="center">
-  <h2>📊 GitHub Stats</h2>
-  <img src="https://streak-stats.demolab.com?user=KiafAhmadKhan&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
-</div>
+  <!-- Right Side Content Panel -->
+  <rect x="435" y="42" width="420" height="156" rx="12" fill="#090f1f" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="435" y="42" width="420" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <text x="462" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#f8fafc" letter-spacing="1">KAIF AHMAD KHAN</text>
+  <text x="462" y="110" font-family="Consolas, monospace" font-size="13" fill="#00f5d4">AI • MACHINE LEARNING • DATA SCIENCE</text>
+
+  <!-- Mini Training Accuracy Curve -->
+  <g transform="translate(462, 128)">
+    <rect x="0" y="0" width="365" height="52" rx="6" fill="#050814" stroke="#1e293b" stroke-width="1"/>
+    <path class="curve" d="M12,42 Q65,40 110,26 T220,14 T350,10" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="14" y="16" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">model.fit(X_train, y_train) — val_acc: 0.964</text>
+  </g>
+</svg>"""
+
+with open("ml-banner.svg", "w", encoding="utf-8") as f:
+    f.write(svg_content)
+
+b64 = base64.b64encode(svg_content.encode("utf-8")).decode("ascii")
+print(b64)
