@@ -5,7 +5,7 @@
 
 
 <div align="center">
-  <img src="./gta-banner.svg" width="100%" alt="GTA Sunset Drive Banner" />
+  <img src="./ml-banner.gif" width="750" alt="Machine Learning Banner" />
 </div>
 
 # 💫 About Me:
