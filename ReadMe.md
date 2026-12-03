@@ -4,7 +4,14 @@
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:991b1b,100:15803d&height=210&section=header&text=Kaif%20Ahmad%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Python%20%26%20SQL&descColor=4ade80&descAlignY=60&descSize=17" width="100%" alt="Kaif Ahmad Khan Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=EF4444&center=true&vCenter=true&width=700&lines=KAIF+AHMAD+KHAN;AI+%26+MACHINE+LEARNING+ENGINEER;DATA+SCIENCE+%7C+PYTHON+%7C+MYSQL" alt="Kaif Ahmad Khan Header" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Data_Science-050505?style=for-the-badge&logo=python&logoColor=22C55E" />
+  <img src="https://img.shields.io/badge/Machine_Learning-EF4444?style=for-the-badge&logo=pytorch&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Deep_Learning-050505?style=for-the-badge&logo=tensorflow&logoColor=22C55E" />
+  <img src="https://img.shields.io/badge/MySQL_%26_Analytics-16A34A?style=for-the-badge&logo=mysql&logoColor=FFFFFF" />
 </div>
 
 <div align="center">
