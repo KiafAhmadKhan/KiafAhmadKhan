@@ -5,7 +5,7 @@
 
 
 <div align="center">
-  <img src="./ml-banner.svg" width="100%" alt="Kaif Ahmad Khan AI/ML Banner" />
+  <img src="./ml-banner.gif" width="100%" alt="Kaif Ahmad Khan AI/ML Banner" />
 </div>
 
 # 💫 About Me:
