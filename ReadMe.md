@@ -5,7 +5,7 @@
 
 
 <div align="center">
-  <img src="game.gif" alt="GitHub Space Shooter" />
+  <img src="./gta-banner.svg" width="100%" alt="GTA Sunset Drive Banner" />
 </div>
 
 # 💫 About Me:
