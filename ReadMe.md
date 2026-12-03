@@ -7,9 +7,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:450a0a,100:dc2626&height=210&section=header&text=Kaif%20Ahmad%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Dark%20Knight%20Mode&descColor=fca5a5&descAlignY=60&descSize=17" width="100%" alt="Kaif Ahmad Khan Red & Black Banner" />
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Gotham's+Data+Scientist+%26+AI%2FML+Engineer;Python+%7C+MySQL+%7C+Deep+Learning+%7C+PyTorch;Turning+Raw+Data+Into+Intelligent+Systems" alt="Red & Black Typing SVG" />
-</div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Data_Science-050505?style=for-the-badge&logo=python&logoColor=22C55E" />
