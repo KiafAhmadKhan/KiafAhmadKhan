@@ -156,5 +156,5 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:8B5CF6&height=120&section=footer&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:450A0A,100:DC2626&height=120&section=footer&animation=twinkling" width="100%" />
 </p>
