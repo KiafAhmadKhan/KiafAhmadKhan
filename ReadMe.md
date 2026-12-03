@@ -146,12 +146,11 @@ hii I am Kaif ahmad khan - data science engineer specilist in artificial intelli
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
+
+
 <div align="center">
-  <h2>📊 GitHub Stats:</h2>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KiafAhmadKhan&theme=dark&hide_border=true" alt="Kaif Ahmad Khan's GitHub Stats" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FF2E2E&center=true&vCenter=true&width=750&height=80&lines=Hi%2C+I'm+Kaif+Ahmad+Khan;AI+%26+ML+Engineer+%7C+Data+Science;Python+%7C+Machine+Learning+%7C+Deep+Learning" alt="Typing Intro" />
 </div>
-
-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:450A0A,100:DC2626&height=120&section=footer&animation=twinkling" width="100%" />
