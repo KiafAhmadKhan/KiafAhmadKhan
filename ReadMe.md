@@ -3,11 +3,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=10B981&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3E%3E%3E+import+kaif_ahmad_khan+as+ds;%3E%3E%3E+ds.skills+%3D+%5B'Python'%2C+'PyTorch'%2C+'SQL'%5D;%3E%3E%3E+ds.status+%3D+'Building+AI%2FML+Models';%3E%3E%3E+print('Ready+to+collaborate!')" alt="Python Terminal" />
 </p>
 
-
 <div align="center">
-  <img src="./ml-banner.gif" width="100%" alt="Kaif Ahmad Khan AI/ML Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04060d,55:0f172a,100:eab308&height=210&section=header&text=Kaif%20Ahmad%20Khan&fontSize=42&fontColor=facc15&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Dark%20Knight%20Mode&descColor=e2e8f0&descAlignY=60&descSize=17" width="100%" alt="Kaif Ahmad Khan Dark Knight Banner" />
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FACC15&center=true&vCenter=true&width=650&lines=Gotham's+Data+Scientist+%26+AI%2FML+Engineer;Python+%7C+MySQL+%7C+Deep+Learning+%7C+PyTorch;Turning+Raw+Data+Into+Intelligent+Systems" alt="Batman Typing SVG" />
+</div>
 # 💫 About Me:
 hii I am Kaif ahmad khan - data science engineer specilist in artificial intelligence and machine learning,<br>"Hello, I am an MCA post graduate with prior experience in technical support at Agis Startek , Also in Uber Technical support team and a strong focus on Data Science and Machine Learning. My core technical stack includes Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn, and PyTorch . Recently, I built an AI-powered personal finance management system featuring custom data cataloging and data lineage to track and manage data workflows And Few more Machine Learning Predictive Models. My support experience gave me strong troubleshooting and communication skills, and now I’m looking to apply my coding and analytical abilities to build scalable, data-driven solutions."
 
