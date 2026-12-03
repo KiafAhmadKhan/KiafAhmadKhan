@@ -4,7 +4,11 @@
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04060d,55:0f172a,100:eab308&height=210&section=header&text=Kaif%20Ahmad%20Khan&fontSize=42&fontColor=facc15&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Dark%20Knight%20Mode&descColor=e2e8f0&descAlignY=60&descSize=17" width="100%" alt="Kaif Ahmad Khan Dark Knight Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:991b1b,100:15803d&height=210&section=header&text=Kaif%20Ahmad%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Python%20%26%20SQL&descColor=4ade80&descAlignY=60&descSize=17" width="100%" alt="Kaif Ahmad Khan Banner" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Data+Scientist+%26+AI%2FML+Engineer;Python+%7C+MySQL+%7C+Deep+Learning+%7C+PyTorch;Turning+Raw+Data+Into+Intelligent+Systems" alt="Typing SVG" />
 </div>
 
 <div align="center">
